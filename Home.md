@@ -17,6 +17,7 @@ Document how you open a command prompt on Windows.
 windows search 'cmd' and open or run as admin depending on task.
 
 Lab 2-1 Packet Tracer Intro: In this lab we set up a virtual network using the packet tracer application.
+
 How do you deploy workstations and switches in Packet Tracer?
 you go to the network devices tab in the bottom left and then drag and drop the desired device into the workspace.
 
@@ -27,6 +28,7 @@ How do you access the command-line terminal on a Packet Tracer PC?
 you click the PC you want and go to the desktop panel at the top and select command prompt. 
 
 Lab 2-2 Observing LAN Activity: In this lab we used Wireshark to inspect the network traffic of pings that we sent out to ourselves and a mystery IP. 
+
 How did you find the Ethernet interface to use for Wireshark?
 There is a connectivity line for each interface and the correct interface will have a weird graph compared to the others which will look very constant or low depending on what's going on with your other network interfaces. 
 
