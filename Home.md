@@ -46,7 +46,8 @@ How do you create a subnet ID within an IP address?
 find out how many bits are needed to represent however many subnets are necessary and then reserve those for use as subnet ID. 
 
 Lab 5-2 Subnetting Charts (4 Points): This was an exercise in finding subnet masks, IDs, and available host ranges for a subnet. 
-What steps would you take to subnet a network? the first step would be to find out how many subnets are needed, then find out how many bits you need to reserve from host ID, then determine what the broadcast addresses will be as well as subnet address, and then finally determine host range. 
+What steps would you take to subnet a network? 
+The first step would be to find out how many subnets are needed, then find out how many bits you need to reserve from host ID, then determine what the broadcast addresses will be as well as subnet address, and then finally determine host range. 
 Given a subnet network address, how would you determine...
 The broadcast address?
 take all bits after subnet ID and flip to one
@@ -55,7 +56,7 @@ you exclude the broadcast and subnet addresses and then keep going until you hit
 
 Lab 6-1 Simple Subnet Design (1 Point) This was a lab about putting the parts together to create 4 subnets and determine subnet addresses, broadcast addresses, subnet masks, etc.  
 If you must support X equal-sized subnets, how many bits do you need in your subnet ID?
-1 bit is 2 subnets so you need X/2 subnets and for the case where X is an odd number increase X by 1 and the answer will be the same 
+1 bit is 2 subnets so you need X/2 subnets and for the case where X is an odd number increase X by 1 and the answer is how many bits are needed. 
 
 Lab 6-2 Subnetting in Packet Tracer (1 Point) this lab we created the subnet from the previous lab in packet tracer using provided startup file. 
 Nothing in particular, but be sure to include the standard entry information (brief summary of lab, any troubleshooting steps you took, etc.).
