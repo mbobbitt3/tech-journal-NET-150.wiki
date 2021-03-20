@@ -43,6 +43,7 @@ How to clear the ARP cache?
 open an elevated command prompt and type arp -d. \
 How you can filter a packet capture in Wireshark to view just ARP packets
 you would select the ARP filter in Wireshark \
+
 Lab 3-2 Observing ARP In Packet Tracer (3 Points)
 How do you assign IP addresses and subnet masks to PCs in Packet Tracer?
 you click on the PC and go to config, and enter an IP address and correct subnet mask. 
@@ -50,6 +51,7 @@ How do you enter admin mode on the CLI in Packet Tracer?
 you open a command prompt for the desired machine and then type enable in the prompt \
 How can you view the MAC address table from the CLI in Packet Tracer?
 go into a elevated command prompt and type show mac-address-table \
+
 Lab 4-1 Simple Routing Lab (4 Points)
 How do you set the gateway address on a workstation in Packet Tracer?
 go into config and in the global settings tab there is an option to enter a default gateway address for the desired workstation. \
@@ -59,6 +61,7 @@ How do you enter simulation mode in Packet Tracer?
 in the bottom right there is a tab called simulation mode that you click and then you can pause play or step to simulate different protocols. \
 How do you set which types of packets you want to see in Simulation Mode?
 In the edit filters tab of simulation mode this will bring up a tab that will allow you to select which types of packets you want to see. \
+
 Lab 5-1 IP/Subnet Mask Exercises: This was an exercise in identifying host and network IDs as well as some basic subnet info. 
 How do you convert a single octet within an IP address from decimal to binary?
 first you take the part after the dot and then create 8 0s as each octet is 8 binary digits or bits and then use binary we learned to represent octet in binary. 
