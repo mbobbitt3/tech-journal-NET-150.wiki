@@ -79,9 +79,24 @@ take all bits after subnet ID and flip to one
 The range of usable IP addresses?
 you exclude the broadcast and subnet addresses and then keep going until you hit the subnet address for the next subnet and then repeat process from there. 
 
-Lab 6-1 Simple Subnet Design (1 Point) This was a lab about putting the parts together to create 4 subnets and determine subnet addresses, broadcast addresses, subnet masks, etc.  
+Lab 6-1 Simple Subnet Design: This was a lab about putting the parts together to create 4 subnets and determine subnet addresses, broadcast addresses, subnet masks, etc.  
 If you must support X equal-sized subnets, how many bits do you need in your subnet ID?
 1 bit is 2 subnets so you need X/2 subnets and for the case where X is an odd number increase X by 1 and the answer is how many bits are needed. 
 
-Lab 6-2 Subnetting in Packet Tracer (1 Point) this lab we created the subnet from the previous lab in packet tracer using provided startup file. 
-Nothing in particular, but be sure to include the standard entry information (brief summary of lab, any troubleshooting steps you took, etc.).
+Lab 6-2 Subnetting in Packet Tracer: this lab we created the subnet from the previous lab in packet tracer using provided startup file. 
+Nothing in particular, but be sure to include the standard entry information (brief summary of lab, any troubleshooting steps you took, etc.). \
+
+Lab 7-1 Tracing Routes: in this lab we used different tracert applications to analyze how pings differ based on distance traveled to various different routers. \
+
+
+Lab 9-1 Packet Tracer: Static Routing (3 Points): In this lab we used Packet Tracer to configure routes using the ip route command to communicate between different networks. \
+Standard entry information (brief summary of lab, any troubleshooting steps you took, etc.).
+Answers to the following questions:
+How do you enter "config mode" from the command-line interface of a router? \
+You got to the CLI panel for the router and type "enable". \ 
+How do you enter a static route through the command-line interface (i.e., what command do you use, and what information does the command include?) \ 
+ip route (dest network add) (subnet mask) (next hop). \
+
+Lab 9-2 Packet Tracer Static Routing, Part II (2 Points) this lab we looked at implementing static routing into a network we built ourselves in packet tracer. \
+When a router receives a packet, what steps does it go through to decide where to send the packet to next? \
+Check to the subnet mask to see if it is on the same network, send to next hop on the router to the correct network address until it reaches the correct one.  \
