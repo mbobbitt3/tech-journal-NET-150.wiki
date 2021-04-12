@@ -100,3 +100,56 @@ ip route (dest network add) (subnet mask) (next hop). \
 Lab 9-2 Packet Tracer Static Routing, Part II (2 Points) this lab we looked at implementing static routing into a network we built ourselves in packet tracer. \
 When a router receives a packet, what steps does it go through to decide where to send the packet to next? \
 Check to the subnet mask to see if it is on the same network, send to next hop on the router to the correct network address until it reaches the correct one.  \
+
+Lab 10-1 Packet Tracer RIP (5 Points) In this lab we used packet tracer to  configure RIPv2 routing among a LAN. 
+
+
+Answers to the following questions:
+
+
+How do you enable RIPv2 on a router?
+
+you enter the config terminal for RIP routing and then type version 2. 
+
+
+What networks should a RIP-enabled router advertise?
+
+whatever networks it's been told to through routing.
+
+
+What command do you use to advertise a network?
+
+you would use the "network (network address to advertise)" 
+
+
+How do you view the PDU details of a packet in Simulation Mode?
+you would find a packet in the event list and then go to the packet details in the colored info header, then click the display PDU tab. 
+
+
+Lab 10-2 RIP Routing Packet Tracer 2 (2 Points) In this lab we further configured a LAN to use RIPv2 networking to get multiple subnets talking to each other using RIP routing. 
+
+
+How do you view the routes in a router's routing table?
+you go to the CLI tab for a router and type "show ip route"
+
+
+Lab 11-1 VLANs in Packet Tracer Part 1 (4 Points) In this lab we used Packet Tracer to set up a network of multiple VLANs so that each computer could ping it's associated machines in a particular VLAN. 
+
+
+How do you create a VLAN on a switch?
+You go to the switch config and then select the VLAN database tab and then add and remove VLANs as needed. 
+
+
+How do you configure an access port on a switch?
+in the config tab of the switch there is a option for each interface to be used as an access or trunk port and this is used to assign certain VLANs their own ports. 
+
+
+How do you configure a trunk port on a switch?
+The same as a access port, but instead after the trunk port is selected a range now needs to be selected that includes all the VLANs we have set up. 
+
+
+Lab 11-2 VLANs in Packet Tracer Part II (2 Points) In this lab we added a connection from the router to the switches so each PC accross all the VLANs from last lab can talk to each other. 
+
+
+What is required for devices on different VLANs to ping each other?
+Routing is required for them to be able to ping each other. 
